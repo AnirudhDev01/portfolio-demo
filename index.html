@@ -1,0 +1,1178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anirudh Bantaram | Full-Stack Web Developer & Data Analyst</title>
+
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5 CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap Icons CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- =========================================
+         Sticky Responsive Navbar
+         ========================================= -->
+    <nav class="navbar navbar-expand-lg navbar-custom sticky-top py-3">
+      <div class="container">
+        <a
+          class="navbar-brand fs-4 d-flex align-items-center gap-2"
+          href="#home"
+        >
+          <i class="bi bi-code-square"></i> Anirudh<span class="text-dark"
+            >.</span
+          >
+        </a>
+        <button
+          class="navbar-toggler border-0 shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul
+            class="navbar-nav ms-auto align-items-lg-center gap-1 mt-3 mt-lg-0"
+          >
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">My Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#education">Education</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#certifications">Certifications</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- =========================================
+         1. Hero Section
+         ========================================= -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <!-- Left Column: Intro & CTAs -->
+          <div class="col-lg-6 order-2 order-lg-1">
+            <div class="mb-3">
+              <span class="badge-availability">
+                <span class="pulse-dot"></span>
+                Available for Opportunities
+              </span>
+            </div>
+            <h1 class="display-4 fw-bold mb-3 lh-sm">
+              Hi, I'm
+              <span style="color: var(--primary-indigo)">Anirudh Bantaram</span>
+            </h1>
+            <h2 class="h5 fw-semibold text-secondary mb-3">
+              MCA Graduate | Full-Stack Web Developer &amp; Data Analyst
+            </h2>
+            <p class="lead text-muted mb-4" style="font-size: 1.075rem">
+              MCA graduate with a strong foundation in full-stack web
+              development and data analytics. Skilled in using AI tools to
+              accelerate coding, debugging, and data analysis.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="d-flex flex-wrap gap-3 mb-4">
+              <a
+                href="#projects"
+                class="btn btn-indigo d-inline-flex align-items-center gap-2"
+              >
+                <i class="bi bi-folder2-open"></i> View My Projects
+              </a>
+              <a
+                href="mailto:anirudhbmca@gmail.com"
+                class="btn btn-outline-indigo d-inline-flex align-items-center gap-2"
+              >
+                <i class="bi bi-envelope"></i> Contact Me
+              </a>
+            </div>
+
+            <!-- Social / Contact Icon Links -->
+            <div class="d-flex align-items-center gap-2 pt-2">
+              <a
+                href="https://github.com/AnirudhDev01"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-link"
+                title="GitHub"
+              >
+                <i class="bi bi-github"></i>
+              </a>
+              <a
+                href="https://linkedin.com/in/anirudhbantaram/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-link"
+                title="LinkedIn"
+              >
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a
+                href="mailto:anirudhbmca@gmail.com"
+                class="social-icon-link"
+                title="Email: anirudhbmca@gmail.com"
+              >
+                <i class="bi bi-envelope-fill"></i>
+              </a>
+              <a
+                href="tel:9347455618"
+                class="social-icon-link"
+                title="Phone: 9347455618"
+              >
+                <i class="bi bi-telephone-fill"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Animated Inline SVG Illustration -->
+          <div class="col-lg-6 order-1 order-lg-2 text-center">
+            <svg
+              class="hero-illustration"
+              viewBox="0 0 540 420"
+              width="520"
+              height="400"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="Animated illustration of a developer working on a laptop"
+            >
+              <defs>
+                <linearGradient
+                  id="bgBlobGrad"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="100%"
+                >
+                  <stop offset="0%" stop-color="#e0e7ff" />
+                  <stop offset="100%" stop-color="#dbeafe" />
+                </linearGradient>
+                <linearGradient
+                  id="laptopScreenGrad"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="100%"
+                >
+                  <stop offset="0%" stop-color="#1e1b4b" />
+                  <stop offset="100%" stop-color="#312e81" />
+                </linearGradient>
+                <linearGradient
+                  id="shirtGrad"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="100%"
+                >
+                  <stop offset="0%" stop-color="#4f46e5" />
+                  <stop offset="100%" stop-color="#2563eb" />
+                </linearGradient>
+              </defs>
+
+              <!-- Decorative Background Blob -->
+              <path
+                d="M90,210 C85,115 170,48 275,55 C380,62 465,125 462,225 C459,325 365,375 260,372 C155,369 95,305 90,210 Z"
+                fill="url(#bgBlobGrad)"
+                opacity="0.75"
+              />
+
+              <!-- Floating Analytics Card (Top Left) -->
+              <g class="anim-float-slow">
+                <rect
+                  x="48"
+                  y="92"
+                  width="118"
+                  height="72"
+                  rx="12"
+                  fill="#ffffff"
+                  stroke="#e2e8f0"
+                  stroke-width="1.5"
+                />
+                <rect
+                  x="62"
+                  y="106"
+                  width="44"
+                  height="6"
+                  rx="3"
+                  fill="#c7d2fe"
+                />
+                <rect
+                  x="62"
+                  y="142"
+                  width="14"
+                  height="12"
+                  rx="3"
+                  fill="#818cf8"
+                />
+                <rect
+                  x="82"
+                  y="132"
+                  width="14"
+                  height="22"
+                  rx="3"
+                  fill="#4f46e5"
+                />
+                <rect
+                  x="102"
+                  y="122"
+                  width="14"
+                  height="32"
+                  rx="3"
+                  fill="#2563eb"
+                />
+                <rect
+                  x="122"
+                  y="136"
+                  width="14"
+                  height="18"
+                  rx="3"
+                  fill="#6366f1"
+                />
+                <rect
+                  x="142"
+                  y="118"
+                  width="14"
+                  height="36"
+                  rx="3"
+                  fill="#0ea5e9"
+                />
+              </g>
+
+              <!-- Floating Code Snippet Card (Top Right) -->
+              <g class="anim-float-reverse">
+                <rect
+                  x="374"
+                  y="84"
+                  width="128"
+                  height="78"
+                  rx="12"
+                  fill="#0f172a"
+                  stroke="#334155"
+                  stroke-width="1.5"
+                />
+                <circle cx="390" cy="100" r="3.5" fill="#ef4444" />
+                <circle cx="402" cy="100" r="3.5" fill="#f59e0b" />
+                <circle cx="414" cy="100" r="3.5" fill="#10b981" />
+                <rect
+                  x="388"
+                  y="114"
+                  width="48"
+                  height="5"
+                  rx="2.5"
+                  fill="#818cf8"
+                />
+                <rect
+                  x="442"
+                  y="114"
+                  width="38"
+                  height="5"
+                  rx="2.5"
+                  fill="#38bdf8"
+                />
+                <rect
+                  x="398"
+                  y="126"
+                  width="66"
+                  height="5"
+                  rx="2.5"
+                  fill="#34d399"
+                />
+                <rect
+                  x="398"
+                  y="138"
+                  width="42"
+                  height="5"
+                  rx="2.5"
+                  fill="#f472b6"
+                />
+                <rect
+                  x="446"
+                  y="138"
+                  width="6"
+                  height="9"
+                  rx="1"
+                  fill="#ffffff"
+                  class="anim-cursor-blink"
+                />
+              </g>
+
+              <!-- Floating Coffee Cup (Bottom Left) -->
+              <g class="anim-float-slow" style="animation-delay: 1s">
+                <rect
+                  x="108"
+                  y="294"
+                  width="30"
+                  height="34"
+                  rx="6"
+                  fill="#ffffff"
+                  stroke="#cbd5e1"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M138,302 C148,302 148,318 138,318"
+                  fill="none"
+                  stroke="#cbd5e1"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                />
+                <rect
+                  x="114"
+                  y="300"
+                  width="18"
+                  height="5"
+                  rx="2.5"
+                  fill="#78350f"
+                  opacity="0.7"
+                />
+                <!-- Steam lines -->
+                <path
+                  d="M117,288 Q121,280 117,272"
+                  fill="none"
+                  stroke="#94a3b8"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  opacity="0.6"
+                />
+                <path
+                  d="M126,288 Q130,280 126,272"
+                  fill="none"
+                  stroke="#94a3b8"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  opacity="0.6"
+                />
+              </g>
+
+              <!-- Desk Surface -->
+              <rect
+                x="75"
+                y="328"
+                width="390"
+                height="14"
+                rx="7"
+                fill="#334155"
+              />
+              <rect
+                x="105"
+                y="342"
+                width="14"
+                height="50"
+                rx="4"
+                fill="#475569"
+              />
+              <rect
+                x="421"
+                y="342"
+                width="14"
+                height="50"
+                rx="4"
+                fill="#475569"
+              />
+
+              <!-- Character Chair Back -->
+              <rect
+                x="195"
+                y="198"
+                width="130"
+                height="125"
+                rx="24"
+                fill="#1e293b"
+              />
+
+              <!-- Character Torso -->
+              <path
+                d="M198,328 C198,255 215,222 260,222 C305,222 322,255 322,328 Z"
+                fill="url(#shirtGrad)"
+              />
+              <!-- Collar -->
+              <path d="M242,222 L260,242 L278,222 Z" fill="#e0e7ff" />
+
+              <!-- Character Head (animated subtle nod) -->
+              <g class="anim-head-nod">
+                <!-- Neck -->
+                <rect
+                  x="249"
+                  y="198"
+                  width="22"
+                  height="28"
+                  rx="8"
+                  fill="#f1c27d"
+                />
+                <!-- Head Shape -->
+                <circle cx="260" cy="172" r="36" fill="#f6d096" />
+                <!-- Hair -->
+                <path
+                  d="M223,166 C223,134 244,126 265,128 C288,130 300,144 297,168 C293,152 282,146 264,146 C244,146 232,155 223,166 Z"
+                  fill="#1e293b"
+                />
+                <!-- Glasses -->
+                <rect
+                  x="236"
+                  y="164"
+                  width="20"
+                  height="14"
+                  rx="5"
+                  fill="none"
+                  stroke="#1e293b"
+                  stroke-width="2.5"
+                />
+                <rect
+                  x="264"
+                  y="164"
+                  width="20"
+                  height="14"
+                  rx="5"
+                  fill="none"
+                  stroke="#1e293b"
+                  stroke-width="2.5"
+                />
+                <line
+                  x1="256"
+                  y1="170"
+                  x2="264"
+                  y2="170"
+                  stroke="#1e293b"
+                  stroke-width="2.5"
+                />
+                <!-- Eyes -->
+                <circle cx="246" cy="171" r="2.2" fill="#0f172a" />
+                <circle cx="274" cy="171" r="2.2" fill="#0f172a" />
+                <!-- Smile -->
+                <path
+                  d="M251,188 Q260,196 269,188"
+                  fill="none"
+                  stroke="#92400e"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                />
+              </g>
+
+              <!-- Left Arm (Typing animation) -->
+              <g class="anim-typing-left">
+                <path
+                  d="M208,244 L232,292 L248,292"
+                  fill="none"
+                  stroke="#3730a3"
+                  stroke-width="18"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <circle cx="250" cy="292" r="8" fill="#f6d096" />
+              </g>
+
+              <!-- Right Arm (Typing animation) -->
+              <g class="anim-typing-right">
+                <path
+                  d="M312,244 L288,292 L272,292"
+                  fill="none"
+                  stroke="#2563eb"
+                  stroke-width="18"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <circle cx="270" cy="292" r="8" fill="#f6d096" />
+              </g>
+
+              <!-- Laptop Base & Screen -->
+              <!-- Laptop Glow Aura -->
+              <ellipse
+                cx="260"
+                cy="285"
+                rx="68"
+                ry="18"
+                fill="#6366f1"
+                opacity="0.22"
+                class="anim-screen-glow"
+              />
+              <!-- Laptop Screen Back/Frame -->
+              <rect
+                x="192"
+                y="250"
+                width="136"
+                height="74"
+                rx="8"
+                fill="#0f172a"
+                stroke="#475569"
+                stroke-width="2"
+              />
+              <!-- Laptop Inner Display Glow -->
+              <rect
+                x="198"
+                y="256"
+                width="124"
+                height="62"
+                rx="4"
+                fill="url(#laptopScreenGrad)"
+                class="anim-screen-glow"
+              />
+              <!-- Tiny Emblem on Laptop Lid -->
+              <circle cx="260" cy="287" r="6" fill="#818cf8" opacity="0.9" />
+              <!-- Laptop Keyboard Base -->
+              <path d="M178,324 L342,324 L336,330 L184,330 Z" fill="#cbd5e1" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <!-- =========================================
+     2. My Projects Section
+     ========================================= -->
+<section
+  id="projects"
+  class="section-padding bg-white border-top border-bottom"
+>
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-heading">My Projects</h2>
+      <p class="text-muted mt-2">
+        Featured work across full-stack web development and data analytics
+      </p>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <!-- Project 1: Finora -->
+      <div class="col-md-6 col-lg-5">
+        <div class="project-card d-flex flex-column">
+          <div class="project-visual-header">
+            
+            <img
+              src="images/finora-project.png"
+              alt="Finora Banking Analytics Dashboard"
+              class="img-fluid w-100 h-100 object-fit-cover"
+            />
+          </div>
+          <div class="card-body p-4 d-flex flex-column">
+            <div
+              class="d-flex justify-content-between align-items-start mb-2"
+            >
+              <div>
+                <h3 class="h4 fw-bold mb-1">Finora</h3>
+                <span class="text-primary small fw-semibold"
+                  >Financial Analysis for Banking Customer</span
+                >
+              </div>
+              <span class="badge bg-light text-dark border"
+                >Data Analytics</span
+              >
+            </div>
+            <p class="text-muted mt-2 mb-4">
+              Analyzed 3,000 banking customer records across 25 attributes
+              using Python, Pandas, and PostgreSQL for data cleaning and
+              EDA. Built an interactive Power BI dashboard with banking
+              KPIs, customer segmentation, and risk analysis.
+            </p>
+            <div class="mt-auto d-flex flex-wrap gap-2">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Pandas</span>
+              <span class="tech-badge">PostgreSQL</span>
+              <span class="tech-badge">Power BI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: Wardrova -->
+      <div class="col-md-6 col-lg-5">
+        <div class="project-card d-flex flex-column">
+          <div class="project-visual-header">
+            
+            <img
+              src="images/wardrova-project.png"
+              alt="Wardrova Clothing E-Commerce Website"
+              class="img-fluid w-100 h-100 object-fit-cover"
+            />
+          </div>
+          <div class="card-body p-4 d-flex flex-column">
+            <div
+              class="d-flex justify-content-between align-items-start mb-2"
+            >
+              <div>
+                <h3 class="h4 fw-bold mb-1">Wardrova</h3>
+                <span class="text-primary small fw-semibold"
+                  >Clothing E-Commerce Website</span
+                >
+              </div>
+              <span class="badge bg-light text-dark border"
+                >Full-Stack</span
+              >
+            </div>
+            <p class="text-muted mt-2 mb-4">
+              Developed a full-stack e-commerce website using PHP and MySQL
+              with separate admin and user modules, backed by relational
+              database tables managing users, products, and orders.
+            </p>
+            <div class="mt-auto d-flex flex-wrap gap-2">
+              <span class="tech-badge">PHP</span>
+              <span class="tech-badge">MySQL</span>
+              <span class="tech-badge">HTML5/CSS3</span>
+              <span class="tech-badge">Bootstrap</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- =========================================
+         3. Skills Section
+         ========================================= -->
+    <section id="skills" class="section-padding">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-heading">Skills</h2>
+          <p class="text-muted mt-2">
+            Core technical competencies in Web Development and Data Analytics
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Web Development Column -->
+          <div class="col-lg-6">
+            <div class="skill-card">
+              <div class="d-flex align-items-center gap-3 mb-4">
+                <div
+                  class="rounded-3 p-2 px-3"
+                  style="
+                    background-color: var(--primary-indigo-light);
+                    color: var(--primary-indigo);
+                  "
+                >
+                  <i class="bi bi-code-slash fs-4"></i>
+                </div>
+                <h3 class="h4 fw-bold mb-0">Web Development</h3>
+              </div>
+
+              <!-- Skill Item -->
+              <div class="mb-4">
+                <div
+                  class="d-flex justify-content-between mb-1 fw-semibold small"
+                >
+                  <span>HTML5 &amp; CSS3</span>
+                  <span class="text-primary">90%</span>
+                </div>
+                <div
+                  class="progress skill-progress"
+                  role="progressbar"
+                  aria-label="HTML5 and CSS3"
+                  aria-valuenow="90"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  <div class="progress-bar" data-width="90%"></div>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <div
+                  class="d-flex justify-content-between mb-1 fw-semibold small"
+                >
+                  <span>Bootstrap 5</span>
+                  <span class="text-primary">88%</span>
+                </div>
+                <div
+                  class="progress skill-progress"
+                  role="progressbar"
+                  aria-label="Bootstrap 5"
+                  aria-valuenow="88"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  <div class="progress-bar" data-width="88%"></div>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <div
+                  class="d-flex justify-content-between mb-1 fw-semibold small"
+                >
+                  <span>JavaScript</span>
+                  <span class="text-primary">80%</span>
+                </div>
+                <div
+                  class="progress skill-progress"
+                  role="progressbar"
+                  aria-label="JavaScript"
+                  aria-valuenow="80"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  <div class="progress-bar" data-width="80%"></div>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <div
+                  class="d-flex justify-content-between mb-1 fw-semibold small"
+                >
+                  <span>PHP &amp; MySQL</span>
+                  <span class="text-primary">82%</span>
+                </div>
+                <div
+                  class="progress skill-progress"
+                  role="progressbar"
+                  aria-label="PHP and MySQL"
+                  aria-valuenow="82"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  <div class="progress-bar" data-width="82%"></div>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <div
+                  class="d-flex justify-content-between mb-1 fw-semibold small"
+                >
+                  <span>React.js</span>
+                  <span class="text-primary">72%</span>
+                </div>
+                <div
+                  class="progress skill-progress"
+                  role="progressbar"
+                  aria-label="React.js"
+                  aria-valuenow="72"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  <div class="progress-bar" data-width="72%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div
+                  class="d-flex justify-content-between mb-1 fw-semibold small"
+                >
+                  <span>Django / Node.js</span>
+                  <span class="text-primary">68%</span>
+                </div>
+                <div
+                  class="progress skill-progress"
+                  role="progressbar"
+                  aria-label="Django and Node.js"
+                  aria-valuenow="68"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  <div class="progress-bar" data-width="68%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Data Analytics Column -->
+          <div class="col-lg-6">
+            <div class="skill-card">
+              <div class="d-flex align-items-center gap-3 mb-4">
+                <div
+                  class="rounded-3 p-2 px-3"
+                  style="background-color: #e0f2fe; color: #0284c7"
+                >
+                  <i class="bi bi-bar-chart-line fs-4"></i>
+                </div>
+                <h3 class="h4 fw-bold mb-0">Data Analytics</h3>
+              </div>
+
+              <div class="mb-4">
+                <div
+                  class="d-flex justify-content-between mb-1 fw-semibold small"
+                >
+                  <span>Python (NumPy, Pandas, Matplotlib)</span>
+                  <span class="text-primary">85%</span>
+                </div>
+                <div
+                  class="progress skill-progress bar-analytics"
+                  role="progressbar"
+                  aria-label="Python"
+                  aria-valuenow="85"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  <div class="progress-bar" data-width="85%"></div>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <div
+                  class="d-flex justify-content-between mb-1 fw-semibold small"
+                >
+                  <span>SQL (MySQL &amp; PostgreSQL)</span>
+                  <span class="text-primary">88%</span>
+                </div>
+                <div
+                  class="progress skill-progress bar-analytics"
+                  role="progressbar"
+                  aria-label="SQL"
+                  aria-valuenow="88"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  <div class="progress-bar" data-width="88%"></div>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <div
+                  class="d-flex justify-content-between mb-1 fw-semibold small"
+                >
+                  <span>Power BI Dashboards</span>
+                  <span class="text-primary">84%</span>
+                </div>
+                <div
+                  class="progress skill-progress bar-analytics"
+                  role="progressbar"
+                  aria-label="Power BI Dashboards"
+                  aria-valuenow="84"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  <div class="progress-bar" data-width="84%"></div>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <div
+                  class="d-flex justify-content-between mb-1 fw-semibold small"
+                >
+                  <span>Microsoft Excel (Pivot, XLOOKUP)</span>
+                  <span class="text-primary">82%</span>
+                </div>
+                <div
+                  class="progress skill-progress bar-analytics"
+                  role="progressbar"
+                  aria-label="Microsoft Excel"
+                  aria-valuenow="82"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  <div class="progress-bar" data-width="82%"></div>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <div
+                  class="d-flex justify-content-between mb-1 fw-semibold small"
+                >
+                  <span>Data Cleaning &amp; EDA</span>
+                  <span class="text-primary">86%</span>
+                </div>
+                <div
+                  class="progress skill-progress bar-analytics"
+                  role="progressbar"
+                  aria-label="Data Cleaning and EDA"
+                  aria-valuenow="86"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  <div class="progress-bar" data-width="86%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div
+                  class="d-flex justify-content-between mb-1 fw-semibold small"
+                >
+                  <span>Data Visualization</span>
+                  <span class="text-primary">80%</span>
+                </div>
+                <div
+                  class="progress skill-progress bar-analytics"
+                  role="progressbar"
+                  aria-label="Data Visualization"
+                  aria-valuenow="80"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                >
+                  <div class="progress-bar" data-width="80%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         4. Education Section
+         ========================================= -->
+    <section
+      id="education"
+      class="section-padding bg-white border-top border-bottom"
+    >
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-heading">Education</h2>
+          <p class="text-muted mt-2">
+            My academic background in Computer Applications and Statistics
+          </p>
+        </div>
+
+        <div class="row justify-content-center g-4">
+          <div class="col-lg-8">
+            <!-- MCA -->
+            <div class="edu-card mb-4">
+              <div
+                class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3"
+              >
+                <div>
+                  <h3 class="h5 fw-bold mb-1">
+                    Master of Computer Application (MCA)
+                  </h3>
+                  <p class="text-muted mb-1">
+                    <i class="bi bi-building me-1 text-primary"></i> Avanthi PG
+                    College, Hyderabad
+                  </p>
+                  <p class="text-secondary small mb-0">
+                    <i class="bi bi-calendar3 me-1"></i> Oct. 2024 – Sep. 2026
+                  </p>
+                </div>
+                <div>
+                  <span class="cgpa-badge">CGPA: 8.1</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- BSc -->
+            <div class="edu-card">
+              <div
+                class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3"
+              >
+                <div>
+                  <h3 class="h5 fw-bold mb-1">
+                    Bachelor of Science (BSc) in Statistics
+                  </h3>
+                  <p class="text-muted mb-1">
+                    <i class="bi bi-building me-1 text-primary"></i> Sri Ram
+                    Degree College, Hyderabad
+                  </p>
+                  <p class="text-secondary small mb-0">
+                    <i class="bi bi-calendar3 me-1"></i> Jun. 2021 – Jun. 2024
+                  </p>
+                </div>
+                <div>
+                  <span class="cgpa-badge">CGPA: 8.81</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         5. Certifications Section
+         ========================================= -->
+    <section id="certifications" class="section-padding">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-heading">Certifications</h2>
+          <p class="text-muted mt-2">
+            Professional credentials earned on Coursera
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Certificate 1 -->
+          <div class="col-md-4">
+            <div class="cert-card d-flex flex-column">
+              <div class="cert-img-wrapper" id="cert-wrapper-1">
+                <!-- Replace src with your certificate image -->
+                <img
+                  id="cert-img-1"
+                  src=""
+                  alt="Google AI Professional Certificate"
+                  class="d-none"
+                />
+                <!-- Attractive Default Placeholder -->
+                <div id="cert-placeholder-1" class="text-center p-4">
+                  <div class="mb-2" style="color: var(--primary-indigo)">
+                    <i class="bi bi-award-fill" style="font-size: 3rem"></i>
+                  </div>
+                  
+                  <div class="text-muted" style="font-size: 0.78rem">
+                    Google AI Professional
+                  </div>
+                </div>
+              </div>
+              <div class="card-body p-4 d-flex flex-column text-center">
+                <h3 class="h6 fw-bold mb-1">
+                  Google AI Professional Certificate
+                </h3>
+                <p class="text-muted small mb-3">Coursera</p>
+                
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 2 -->
+          <div class="col-md-4">
+            <div class="cert-card d-flex flex-column">
+              <div class="cert-img-wrapper" id="cert-wrapper-2">
+                <!-- Replace src with your certificate image -->
+                <img
+                  id="cert-img-2"
+                  src=""
+                  alt="Microsoft Power BI Data Analyst Professional Certificate"
+                  class="d-none"
+                />
+                <!-- Attractive Default Placeholder -->
+                <div id="cert-placeholder-2" class="text-center p-4">
+                  <div class="mb-2" style="color: #0284c7">
+                    <i
+                      class="bi bi-patch-check-fill"
+                      style="font-size: 3rem"
+                    ></i>
+                  </div>
+                  
+                  <div class="text-muted" style="font-size: 0.78rem">
+                    Microsoft Power BI Data Analyst
+                  </div>
+                </div>
+              </div>
+              <div class="card-body p-4 d-flex flex-column text-center">
+                <h3 class="h6 fw-bold mb-1">
+                  Microsoft Power BI Data Analyst Professional Certificate
+                </h3>
+                <p class="text-muted small mb-3">Coursera</p>
+                
+              </div>
+            </div>
+          </div>
+
+          <!-- Certificate 3 -->
+          <div class="col-md-4">
+            <div class="cert-card d-flex flex-column">
+              <div class="cert-img-wrapper" id="cert-wrapper-3">
+                <!-- Replace src with your certificate image -->
+                <img
+                  id="cert-img-3"
+                  src=""
+                  alt="Google Data Analytics Professional Certificate"
+                  class="d-none"
+                />
+                <!-- Attractive Default Placeholder -->
+                <div id="cert-placeholder-3" class="text-center p-4">
+                  <div class="mb-2" style="color: #059669">
+                    <i class="bi bi-trophy-fill" style="font-size: 3rem"></i>
+                  </div>
+                 
+                  <div class="text-muted" style="font-size: 0.78rem">
+                    Google Data Analytics
+                  </div>
+                </div>
+              </div>
+              <div class="card-body p-4 d-flex flex-column text-center">
+                <h3 class="h6 fw-bold mb-1">
+                  Google Data Analytics Professional Certificate
+                </h3>
+                <p class="text-muted small mb-3">Coursera</p>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         6. Simple Dark Footer
+         ========================================= -->
+    <footer class="footer-dark py-5">
+      <div class="container">
+        <div class="row align-items-center gy-3 text-center text-md-start">
+          <div class="col-md-6">
+            <p class="mb-1 fw-semibold text-white">
+              &copy; 2026 Anirudh Bantaram. All rights reserved.
+            </p>
+            <p class="small mb-0 text-secondary">
+              <i class="bi bi-geo-alt-fill me-1"></i> Hyderabad, India
+            </p>
+          </div>
+          <div class="col-md-6">
+            <div
+              class="d-flex justify-content-center justify-content-md-end gap-2"
+            >
+              <a
+                href="mailto:anirudhbmca@gmail.com"
+                class="footer-link-icon"
+                title="Email: anirudhbmca@gmail.com"
+              >
+                <i class="bi bi-envelope-fill"></i>
+              </a>
+              <a
+                href="tel:9347455618"
+                class="footer-link-icon"
+                title="Phone: 9347455618"
+              >
+                <i class="bi bi-telephone-fill"></i>
+              </a>
+              <a
+                href="https://linkedin.com/in/anirudhbantaram/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link-icon"
+                title="LinkedIn"
+              >
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a
+                href="https://github.com/AnirudhDev01"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-link-icon"
+                title="GitHub"
+              >
+                <i class="bi bi-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle CDN -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Custom JavaScript for Animations & Certificate Preview -->
+    <script src="script.js"></script>
+      
+    
+  </body>
+</html>
